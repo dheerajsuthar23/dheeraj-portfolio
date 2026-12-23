@@ -23,7 +23,20 @@ a{color:#111;text-decoration:none}a:hover{color:#2350E0}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .track{animation:slide 36s linear infinite}
 @media (prefers-reduced-motion:reduce){.track{animation:none}.btn:hover{transform:none}}
-@media (max-width:760px){.hero-h{font-size:64px !important}.sec-h{font-size:48px !important}.step{margin-left:0 !important}}
+@media (max-width:760px){
+.wrap{padding:0 18px}
+.hero-h{font-size:60px !important}
+.sec-h{font-size:42px !important}
+.big-h{font-size:52px !important}
+.mid-h{font-size:30px !important}
+.step{margin-left:0 !important;padding:22px !important}
+.topnav{flex-wrap:nowrap !important;overflow-x:auto;max-width:100%}
+.topnav a{white-space:nowrap}
+.topright{display:none}
+section{padding-top:64px !important;padding-bottom:64px !important}
+.box{box-shadow:5px 5px 0 #111}
+.btn{padding:11px 15px;font-size:13px}
+}
 </style>
 <style>html{scroll-behavior:smooth}</style>
 </head>
@@ -32,8 +45,8 @@ a{color:#111;text-decoration:none}a:hover{color:#2350E0}
 
 <div style="background:#111;color:#fff">
 <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px">
-<div style="display:flex;flex-wrap:wrap"><a href="#services" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Services</a><a href="#proof" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Proof</a><a href="#websites" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Sites</a><a href="case-studies.html" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Case studies</a><a href="#contact" class="lbl" style="color:#fff;padding:12px 16px;">Contact</a></div>
-<a href="https://www.linkedin.com/in/dheeraj-s-92480b121/" class="lbl" style="color:#F9CB2E;padding:12px 0">LinkedIn ↗</a>
+<div class="topnav" style="display:flex;flex-wrap:wrap"><a href="#services" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Services</a><a href="#proof" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Proof</a><a href="#stack" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Tools</a><a href="#process" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Process</a><a href="#websites" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Sites</a><a href="case-studies.html" class="lbl" style="color:#fff;padding:12px 16px;border-right:1px solid #333">Case studies</a><a href="#contact" class="lbl" style="color:#fff;padding:12px 16px;">Contact</a></div>
+<a href="https://www.linkedin.com/in/dheeraj-s-92480b121/" class="lbl topright" style="color:#F9CB2E;padding:12px 0">LinkedIn ↗</a>
 </div>
 </div>
 
@@ -206,6 +219,28 @@ a{color:#111;text-decoration:none}a:hover{color:#2350E0}
 </div>
 </section>
 
+<section id="stack" style="border-top:3px solid #111;padding:100px 0">
+<div class="wrap">
+<p class="lbl" style="margin:0;color:#2350E0">Tools I work in</p>
+<h2 class="d sec-h" style="font-size:80px;color:#111;margin:12px 0 0">Certified-level stack</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:28px;margin-top:44px">
+
+<div class="box" style="background:#fff;padding:24px"><div style="display:flex;align-items:center;gap:10px"><span style="width:16px;height:16px;border:2px solid #111;border-radius:4px;background:#EF4444"></span><p class="d" style="margin:0;font-size:28px;color:#111">Zoho suite</p></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Zoho One</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">CRM</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Bigin</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Books</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Inventory</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Creator</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">SalesIQ</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Flow</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Analytics</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Campaigns</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">People</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Payroll</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">+ 15 more</span></div></div>
+
+<div class="box" style="background:#fff;padding:24px"><div style="display:flex;align-items:center;gap:10px"><span style="width:16px;height:16px;border:2px solid #111;border-radius:4px;background:#F9CB2E"></span><p class="d" style="margin:0;font-size:28px;color:#111">Websites &amp; stores</p></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Shopify</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">WordPress</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">WooCommerce</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Wix Studio</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Zoho Sites</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Webflow</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Framer</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Lovable</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Netlify</span></div></div>
+
+<div class="box" style="background:#fff;padding:24px"><div style="display:flex;align-items:center;gap:10px"><span style="width:16px;height:16px;border:2px solid #111;border-radius:4px;background:#12B981"></span><p class="d" style="margin:0;font-size:28px;color:#111">Marketplaces</p></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Amazon Seller Central</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Amazon Ads</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Flipkart Seller Hub</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Blinkit</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Meesho</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Helium10</span></div></div>
+
+<div class="box" style="background:#fff;padding:24px"><div style="display:flex;align-items:center;gap:10px"><span style="width:16px;height:16px;border:2px solid #111;border-radius:4px;background:#2350E0"></span><p class="d" style="margin:0;font-size:28px;color:#111">Ads &amp; analytics</p></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Google Ads</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Meta Ads</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">LinkedIn Ads</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">YouTube Ads</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">GA4</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Tag Manager</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Clarity</span></div></div>
+
+<div class="box" style="background:#fff;padding:24px"><div style="display:flex;align-items:center;gap:10px"><span style="width:16px;height:16px;border:2px solid #111;border-radius:4px;background:#12B981"></span><p class="d" style="margin:0;font-size:28px;color:#111">WhatsApp &amp; email</p></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Meta Cloud API</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">WATI</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Interakt</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Zoko</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">AiSensy</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Gallabox</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Gupshup</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Zoho Campaigns</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Mailchimp</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Brevo</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Klaviyo</span></div></div>
+
+<div class="box" style="background:#fff;padding:24px"><div style="display:flex;align-items:center;gap:10px"><span style="width:16px;height:16px;border:2px solid #111;border-radius:4px;background:#111"></span><p class="d" style="margin:0;font-size:28px;color:#111">SEO &amp; AI</p></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Search Console</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Semrush</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Ahrefs</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Ubersuggest</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Screaming Frog</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">SurferSEO</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">ChatGPT</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Claude</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Canva AI</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Zapier</span><span class="tag" style="background:#F3F1EA;color:#111;font-size:12px">Make</span></div></div>
+
+</div>
+</div>
+</section>
+
 <section id="proof" style="border-top:3px solid #111;padding:100px 0">
 <div class="wrap">
 <h2 class="d sec-h" style="font-size:96px;color:#111;margin:0;display:inline-block;border-bottom:6px solid #111;padding-bottom:6px">Proof, not promises.</h2>
@@ -253,6 +288,40 @@ a{color:#111;text-decoration:none}a:hover{color:#2350E0}
 <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:44px">
 <a href="case-studies.html" class="btn" style="background:#111;color:#fff">See full case studies →</a>
 <span style="color:#111;font-weight:500">Zoho CRM projects, Amazon &amp; Shopify growth stories</span>
+</div>
+</div>
+</section>
+
+<section id="process" class="dots" style="border-top:3px solid #111;padding:100px 0">
+<div class="wrap">
+<h2 class="d sec-h" style="font-size:80px;color:#111;margin:0">How we work together</h2>
+<div style="display:flex;flex-direction:column;margin-top:44px">
+
+<div class="box step" style="background:#2350E0;color:#fff;padding:26px 32px;margin-left:0px;margin-top:-6px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="min-width:220px"><p class="lbl" style="margin:0">Step 1</p><p class="d" style="margin:6px 0 0;font-size:52px">Audit</p></div>
+<div style="flex:1;min-width:260px"><p style="margin:0;font-size:17px;font-weight:500">Free review of your website, listings, ads and tools — where the sales are leaking.</p><span class="tag" style="margin-top:10px;background:rgba(0,0,0,.28);border-color:currentColor;color:inherit">Free · 2 days</span></div>
+</div>
+
+<div class="box step" style="background:#F9CB2E;color:#111;padding:26px 32px;margin-left:40px;margin-top:-6px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="min-width:220px"><p class="lbl" style="margin:0">Step 2</p><p class="d" style="margin:6px 0 0;font-size:52px">Build</p></div>
+<div style="flex:1;min-width:260px"><p style="margin:0;font-size:17px;font-weight:500">Website or Shopify store designed, built and connected to your CRM and WhatsApp.</p><span class="tag" style="margin-top:10px;background:rgba(0,0,0,.28);border-color:currentColor;color:inherit">Site · Store · CRM</span></div>
+</div>
+
+<div class="box step" style="background:#EF4444;color:#fff;padding:26px 32px;margin-left:80px;margin-top:-6px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="min-width:220px"><p class="lbl" style="margin:0">Step 3</p><p class="d" style="margin:6px 0 0;font-size:52px">Launch</p></div>
+<div style="flex:1;min-width:260px"><p style="margin:0;font-size:17px;font-weight:500">Products live on Shopify, Amazon, Flipkart and Blinkit with content that converts.</p><span class="tag" style="margin-top:10px;background:rgba(0,0,0,.28);border-color:currentColor;color:inherit">Listings · A+ content</span></div>
+</div>
+
+<div class="box step" style="background:#12B981;color:#111;padding:26px 32px;margin-left:120px;margin-top:-6px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="min-width:220px"><p class="lbl" style="margin:0">Step 4</p><p class="d" style="margin:6px 0 0;font-size:52px">Grow</p></div>
+<div style="flex:1;min-width:260px"><p style="margin:0;font-size:17px;font-weight:500">Google, Meta and LinkedIn ads plus SEO, tuned weekly against real sales.</p><span class="tag" style="margin-top:10px;background:rgba(0,0,0,.28);border-color:currentColor;color:inherit">ROAS · CPA · Leads</span></div>
+</div>
+
+<div class="box step" style="background:#111;color:#F9CB2E;padding:26px 32px;margin-left:160px;margin-top:-6px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="min-width:220px"><p class="lbl" style="margin:0">Step 5</p><p class="d" style="margin:6px 0 0;font-size:52px">Automate</p></div>
+<div style="flex:1;min-width:260px"><p style="margin:0;font-size:17px;font-weight:500">Zoho, WhatsApp and email flows so every lead and customer is followed up.</p><span class="tag" style="margin-top:10px;background:rgba(0,0,0,.28);border-color:currentColor;color:inherit">CRM · Bots · Drips</span></div>
+</div>
+
 </div>
 </div>
 </section>
@@ -325,7 +394,7 @@ a{color:#111;text-decoration:none}a:hover{color:#2350E0}
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 520px;min-width:0">
 <p class="lbl" style="margin:0;color:#111">Ready to grow?</p>
-<h2 class="d" style="font-size:96px;color:#111;margin:12px 0 0;line-height:.9">Let's build your growth engine.</h2>
+<h2 class="d big-h" style="font-size:96px;color:#111;margin:12px 0 0;line-height:.9">Let's build your growth engine.</h2>
 <p style="margin:20px 0 0;color:#111;font-size:18px;font-weight:500">Free website &amp; ads audit · Fixed-price packages · Bengaluru, working India-wide</p>
 </div>
 <div class="box" style="flex:0 1 380px;background:#fff;padding:26px;display:flex;flex-direction:column;gap:14px">
